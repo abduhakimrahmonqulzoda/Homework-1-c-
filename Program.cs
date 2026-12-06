@@ -7,7 +7,13 @@
 // string b=Console.ReadLine();
 // Console.Write("Студент: "+a+" "+b);
 
-3.
+// 3.
+// string a=Console.ReadLine();
+// string b=Console.ReadLine();
+// Console.WriteLine($"Советую сыграть в {a} - это отличная игра в жанре {b}!");
+
+4.
 string a=Console.ReadLine();
-string b=Console.ReadLine();
-Console.WriteLine($"Советую сыграть в {a} - это отличная игра в жанре {b}!");
+Console.WriteLine("*********");
+Console.WriteLine($"*  {a}  *");
+Console.WriteLine("*********");
