@@ -12,8 +12,12 @@
 // string b=Console.ReadLine();
 // Console.WriteLine($"Советую сыграть в {a} - это отличная игра в жанре {b}!");
 
-4.
-string a=Console.ReadLine();
-Console.WriteLine("*********");
-Console.WriteLine($"*  {a}  *");
-Console.WriteLine("*********");
+// 4.
+// string a=Console.ReadLine();
+// Console.WriteLine("*********");
+// Console.WriteLine($"*  {a}  *");
+// Console.WriteLine("*********");
+
+5.
+int a=Convert.ToInt32(Console.ReadLine());   
+Console.WriteLine($"Предыдущее:{a-1},Следующее:{a+1}");
