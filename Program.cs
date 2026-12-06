@@ -35,7 +35,15 @@
 // int a=int.Parse(Console.ReadLine());
 // Console.WriteLine($"В {a} часах: {a*60} минут или {a*60*60} секунд.");
 
-9.
-double a=double.Parse(Console.ReadLine());
-int b=int.Parse(Console.ReadLine());
-Console.WriteLine($"Итого к оплате: {a*b}");
+// 9.
+// double a=double.Parse(Console.ReadLine());
+// int b=int.Parse(Console.ReadLine());
+// Console.WriteLine($"Итого к оплате: {a*b}");
+
+10.
+int a=Convert.ToInt32(Console.ReadLine());
+int b=Convert.ToInt32(Console.ReadLine());
+int temp=a;
+a=b;
+b=temp;
+Console.WriteLine($"Теперь a = {a}, a b={b}");
