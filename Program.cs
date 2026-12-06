@@ -18,6 +18,10 @@
 // Console.WriteLine($"*  {a}  *");
 // Console.WriteLine("*********");
 
-5.
-int a=Convert.ToInt32(Console.ReadLine());   
-Console.WriteLine($"Предыдущее:{a-1},Следующее:{a+1}");
+// 5.
+// int a=Convert.ToInt32(Console.ReadLine());   
+// Console.WriteLine($"Предыдущее:{a-1},Следующее:{a+1}");
+
+6.
+int a=int.Parse(Console.ReadLine());
+Console.WriteLine($" В 2026 году вам исполнится {2026-a} лет.");
