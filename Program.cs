@@ -22,6 +22,11 @@
 // int a=Convert.ToInt32(Console.ReadLine());   
 // Console.WriteLine($"Предыдущее:{a-1},Следующее:{a+1}");
 
-6.
+// 6.
+// int a=int.Parse(Console.ReadLine());
+// Console.WriteLine($" В 2026 году вам исполнится {2026-a} лет.");
+
+7.
 int a=int.Parse(Console.ReadLine());
-Console.WriteLine($" В 2026 году вам исполнится {2026-a} лет.");
+int b=int.Parse(Console.ReadLine());
+Console.WriteLine($"Каждому достанется по {a/b} куска");
