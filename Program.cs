@@ -2,7 +2,12 @@
 // string c=Console.ReadLine();
 // Console.WriteLine(c+" "+c);
 
-2.
+// 2.
+// string a=Console.ReadLine();
+// string b=Console.ReadLine();
+// Console.Write("Студент: "+a+" "+b);
+
+3.
 string a=Console.ReadLine();
 string b=Console.ReadLine();
-Console.Write("Студент: "+a+" "+b);
+Console.WriteLine($"Советую сыграть в {a} - это отличная игра в жанре {b}!");
