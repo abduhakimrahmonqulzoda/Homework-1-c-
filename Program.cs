@@ -26,7 +26,11 @@
 // int a=int.Parse(Console.ReadLine());
 // Console.WriteLine($" В 2026 году вам исполнится {2026-a} лет.");
 
-7.
+// 7.
+// int a=int.Parse(Console.ReadLine());
+// int b=int.Parse(Console.ReadLine());
+// Console.WriteLine($"Каждому достанется по {a/b} куска");
+
+8.
 int a=int.Parse(Console.ReadLine());
-int b=int.Parse(Console.ReadLine());
-Console.WriteLine($"Каждому достанется по {a/b} куска");
+Console.WriteLine($"В {a} часах: {a*60} минут или {a*60*60} секунд.");
