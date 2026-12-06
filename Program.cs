@@ -31,6 +31,11 @@
 // int b=int.Parse(Console.ReadLine());
 // Console.WriteLine($"Каждому достанется по {a/b} куска");
 
-8.
-int a=int.Parse(Console.ReadLine());
-Console.WriteLine($"В {a} часах: {a*60} минут или {a*60*60} секунд.");
+// 8.
+// int a=int.Parse(Console.ReadLine());
+// Console.WriteLine($"В {a} часах: {a*60} минут или {a*60*60} секунд.");
+
+9.
+double a=double.Parse(Console.ReadLine());
+int b=int.Parse(Console.ReadLine());
+Console.WriteLine($"Итого к оплате: {a*b}");
